@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тихий Дон — о романе</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Тихий Дон</a>
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html" class="active">О романе</a></li>
+                    <li><a href="characters.html">Персонажи</a></li>
+                    <li><a href="history.html">История создания</a></li>
+                    <li><a href="media.html">Экранизации</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div class="breadcrumbs">
+            <a href="index.html">Главная</a> / <span>О романе</span>
+        </div>
+        <div class="two-columns">
+            <div class="content-left">
+                <h1>О романе «Тихий Дон»</h1>
+                <p><strong>«Тихий Дон»</strong> — роман-эпопея Михаила Шолохова в четырёх томах, одно из центральных произведений русской литературы XX века. Роман повествует о судьбе донского казачества в годы Первой мировой войны, революции 1917 года и Гражданской войны.</p>
+                
+                <h2>Краткое содержание</h2>
+                <p>В центре сюжета — семья Мелеховых из хутора Татарского. Главный герой, Григорий Мелехов, мечется между долгом, любовью и правдой. Его отношения с замужней Аксиньей и законной женой Натальей становятся отражением раскола всего казачества. Роман заканчивается трагически: Григорий теряет почти всех близких и возвращается в родной дом, где остаётся только его сын.</p>
+                
+                <h2>Основные темы</h2>
+                <ul>
+                    <li>Трагедия народа в эпоху войн и революций</li>
+                    <li>Любовь и долг</li>
+                    <li>Честь и предательство</li>
+                    <li>Поиски правды</li>
+                </ul>
+            </div>
+            <div class="sidebar-right">
+                <div class="info-box">
+                    <h3>📚 Факты о романе</h3>
+                    <ul>
+                        <li><strong>Годы написания:</strong> 1925–1940</li>
+                        <li><strong>Объём:</strong> 4 тома, около 2000 страниц</li>
+                        <li><strong>Сталинская премия:</strong> 1941 год</li>
+                        <li><strong>Нобелевская премия:</strong> 1965 год</li>
+                        <li><strong>Переведён:</strong> более чем на 100 языков</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="fact-block">
+            <p>
+                <div class="fact-block" id="factBlock">
+                    <p id="randomFact">✨ <strong>Интересный факт:</strong> <!-- сюда будет вставлен случайный факт --></p>
+                    <button id="newFactBtn" class="gallery-btn" style="margin-top: 15px; background: #CD853F;"> Новый факт</button>
+                </div>
+            </p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 | Образовательный проект «Тихий Дон»</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

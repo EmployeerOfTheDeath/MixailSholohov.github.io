@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тихий Дон — экранизации</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Тихий Дон</a>
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О романе</a></li>
+                    <li><a href="characters.html">Персонажи</a></li>
+                    <li><a href="history.html">История создания</a></li>
+                    <li><a href="media.html" class="active">Экранизации</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div class="breadcrumbs">
+            <a href="index.html">Главная</a> / <span>Экранизации</span>
+        </div>
+        <h1>Экранизации романа</h1>
+        
+        <div class="film-card">
+            <h2>🎬 Фильм Сергея Герасимова (1957–1958)</h2>
+            <p>Классическая трёхсерийная экранизация. В главных ролях: Пётр Глебов (Григорий), Элина Быстрицкая (Аксинья). Фильм получил призы на международных фестивалях.</p>
+        </div>
+        
+        <div class="film-card">
+            <h2>📺 Сериал Сергея Бондарчука (2015)</h2>
+            <p>14-серийный фильм, снятый потомком Шолохова. В роли Григория — Евгений Ткачук. Современное прочтение классики.</p>
+        </div>
+
+        <h2>Галерея кадров</h2>
+
+        <div class="gallery" id="gallery">
+            <div class="gallery-item">
+                <img src="images/film1957.png" alt="Кадр из фильма 1957 года">
+                <div class="gallery-caption"> Фильм 1957 г.</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/film1957AksandGri.png" alt="Аксинья и Григорий">
+                <div class="gallery-caption"> Аксинья и Григорий</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/don.png" alt="Сцена на Дону">
+                <div class="gallery-caption">Сцена на Дону</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/serial2015.png" alt="Сериал 2015 г.">
+                <div class="gallery-caption"> Сериал 2015 г.</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/serial2015Evgeni.png" alt="Евгений Ткачук">
+                <div class="gallery-caption">Евгений Ткачук</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/sirial2015Final.png" alt="Финальная сцена">
+                <div class="gallery-caption">Финальная сцена</div>
+            </div>
+        </div>
+
+        <div class="gallery-controls">
+            <button id="prevBtn" class="gallery-btn">◀ Назад</button>
+            <button id="nextBtn" class="gallery-btn">Вперёд ▶</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 | Образовательный проект «Тихий Дон»</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

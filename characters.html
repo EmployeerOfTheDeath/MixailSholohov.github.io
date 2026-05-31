@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тихий Дон — персонажи</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Тихий Дон</a>
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О романе</a></li>
+                    <li><a href="characters.html" class="active">Персонажи</a></li>
+                    <li><a href="history.html">История создания</a></li>
+                    <li><a href="media.html">Экранизации</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div class="breadcrumbs">
+            <a href="index.html">Главная</a> / <span>Персонажи</span>
+        </div>
+        <h1>Главные персонажи</h1>
+        <p class="page-intro">Пять ключевых героев, чьи судьбы составляют душу романа «Тихий Дон».</p>
+        
+        <div class="characters-grid">
+            <!-- Григорий Мелехов -->
+            <div class="character-card" data-name="Григорий Мелехов">
+                <img class="character-avatar" src="images/Melexov.jpg" alt="Григорий Мелехов">
+                <h3>Григорий Мелехов</h3>
+                <p class="character-quote">«Я сам себе судья»</p>
+                <p class="character-desc-short">Главный герой, казак, мечущийся между белыми и красными.</p>
+                <button class="character-btn" data-modal="gregory">Подробнее</button>
+            </div>
+            <!-- Аксинья Астахова -->
+            <div class="character-card" data-name="Аксинья Астахова">
+                <img class="character-avatar" src="images/Astaxova.png" alt="Аксинья Астахова">
+                <h3>Аксинья Астахова</h3>
+                <p class="character-quote">«Горькая моя ягодка...»</p>
+                <p class="character-desc-short">Возлюбленная Григория, трагическая женская судьба.</p>
+                <button class="character-btn" data-modal="axinya">Подробнее</button>
+            </div>
+            <!-- Наталья Коршунова -->
+            <div class="character-card" data-name="Наталья Коршунова">
+                <img class="character-avatar" src="images/Korshynova.jpg" alt="Наталья Коршунова">
+                <h3>Наталья Коршунова</h3>
+                <p class="character-quote">«Я тебя, Гриша, никому не отдам»</p>
+                <p class="character-desc-short">Законная жена Григория, олицетворение верности.</p>
+                <button class="character-btn" data-modal="natalia">Подробнее</button>
+            </div>
+            <!-- Михаил Кошевой -->
+            <div class="character-card" data-name="Михаил Кошевой">
+                <img class="character-avatar" src="images/Koshevoi.jpg" alt="Михаил Кошевой">
+                <h3>Михаил Кошевой</h3>
+                <p class="character-quote">«Кровь — не водица»</p>
+                <p class="character-desc-short">Красноармеец, бывший друг Григория, затем враг.</p>
+                <button class="character-btn" data-modal="mikhail">Подробнее</button>
+            </div>
+            <!-- Пётр Мелехов -->
+            <div class="character-card" data-name="Пётр Мелехов">
+                <img class="character-avatar" src="images/PetrMelexov.jpg" alt="Пётр Мелехов">
+                <h3>Пётр Мелехов</h3>
+                <p class="character-quote">«Казак без коня — сирота»</p>
+                <p class="character-desc-short">Старший брат Григория, убит во время Гражданской войны.</p>
+                <button class="character-btn" data-modal="petr">Подробнее</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Модальные окна (без изменений) -->
+    <div id="modal-gregory" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Григорий Мелехов</h2>
+            <p>Прототип — казак из станицы Вёшенской. Григорий — сложный, противоречивый герой. Он храбр, но жесток, любит глубоко, но причиняет боль. Его путь — от героя Первой мировой до человека, потерявшего всё.</p>
+        </div>
+    </div>
+    <div id="modal-axinya" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Аксинья Астахова</h2>
+            <p>Красивая, страстная женщина. Долгое время была любовницей Григория. Трагически погибает в конце романа от пули случайного патруля.</p>
+        </div>
+    </div>
+    <div id="modal-natalia" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Наталья Коршунова</h2>
+            <p>Кроткая, любящая жена. Не выдержав измен Григория, пыталась сделать аборт и умерла от заражения крови.</p>
+        </div>
+    </div>
+    <div id="modal-mikhail" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Михаил Кошевой</h2>
+            <p>Бескомпромиссный революционер. После убийства Петра Мелехова женится на Дуняше, сестре Григория.</p>
+        </div>
+    </div>
+    <div id="modal-petr" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Пётр Мелехов</h2>
+            <p>Старший брат Григория, офицер. Застрелен красноармейцами во главе с Кошевым.</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 | Образовательный проект «Тихий Дон»</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
