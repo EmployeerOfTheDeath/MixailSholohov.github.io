@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма обратной связи</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto Slab', serif;
+            background: transparent;
+            padding: 20px;
+        }
+
+        .form-container {
+            background: #fff8f0;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+                display: block;
+                margin-bottom: 6px;
+                font-weight: 600;
+                color: #2C2C2C;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: 'Roboto Slab', serif;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        .form-control:focus {
+                outline: none;
+                border-color: #8B2500;
+                box-shadow: 0 0 5px rgba(139,37,0,0.3);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+
+        }
+
+        .btn-submit {
+            background: #8B2500;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Roboto Slab', serif;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+                background: #6b1c00;
+        }
+
+        .small-note {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <form id="feedbackForm" action="#" method="post">
+            <div class="form-group">
+                <label for="name">Ваше имя *</label>
+                <input type="text" id="name" name="name" required class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="topic">Тема обращения</label>
+                <select id="topic" name="topic" class="form-control">
+                    <option value="question">Вопрос о романе</option>
+                    <option value="suggestion">Предложение</option>
+                    <option value="bug">Ошибка на сайте</option>
+                    <option value="other">Другое</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Сообщение *</label>
+                <textarea id="message" name="message" rows="5" required class="form-control"></textarea>
+            </div>
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" name="subscribe"> Подписаться на новости проекта
+                </label>
+            </div>
+            <button type="submit" class="btn-submit">Отправить</button>
+        </form>
+        <p class="small-note">* — поля обязательны для заполнения</p>
+    </div>
+
+    <script>
+        const form = document.getElementById('feedbackForm');
+        form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Спасибо! Ваше сообщение отправлено (учебная версия).');
+        form.reset();
+        });
+    </script>
+</body>
+</html>
