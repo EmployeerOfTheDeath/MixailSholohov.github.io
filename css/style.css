@@ -153,7 +153,7 @@ h1, h2, h3, .logo {
     font-style: italic;
     max-width: 800px;
     margin: 0 auto 15px;
-    min-height: 100px;   /* подберите значение под самую длинную цитату */
+    min-height: 100px;   
     align-items: center; /* вертикальное центрирование текста */
 }
 
@@ -195,6 +195,8 @@ h1, h2, h3, .logo {
     border-radius: 12px;
     margin: 30px 0;
     text-align: center;
+    min-height: 180px;
+    position: relative; 
 }
 
 /* хлебные крошки */
@@ -398,6 +400,7 @@ h1, h2, h3, .logo {
     color: #FDF5E6;
     text-align: center;
     padding: 1px 0;
+    min-height: 10%;
 }
 /* Адаптивность */
 @media (max-width: 768px) {
